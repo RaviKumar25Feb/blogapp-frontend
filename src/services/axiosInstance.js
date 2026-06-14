@@ -1,5 +1,5 @@
 import axios from "axios";
 
 export default axios.create({
-    baseURL: "http://localhost:4000/api/blogs"
+    baseURL: "https://blogapp-backend-n28l.onrender.com/api/blogs"
 })
